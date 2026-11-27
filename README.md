@@ -14,12 +14,10 @@
 
 ## ☁️ Certificações AWS
 
-<div align="center">
-
-![AWS AI Practitioner](https://img.shields.io/badge/AWS-AI_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![AWS Cloud Foundations](https://img.shields.io/badge/AWS-Cloud_Foundations-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-AI_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS AI Practitioner" />
+  <img src="https://img.shields.io/badge/AWS-Cloud_Foundations-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Cloud Foundations" />
+</p>
 
 > 🔗 [Ver minhas credenciais no Credly](https://www.credly.com/users/renata-claudino/badges)
 
@@ -27,11 +25,9 @@
 
 ## 🛠️ Tecnologias
 
-<div align="center">
-
-![Skills](https://skillicons.dev/icons?i=python,java,aws,linux,git,github)
-
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,aws,linux,git,github" alt="Tecnologias" />
+</p>
 
 ---
 
@@ -49,4 +45,18 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=renataclaudino&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com?user=renataclaudino&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+## 💬 Vamos conversar?
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/renataclaudino/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" alt="Onda" />
 </p>
