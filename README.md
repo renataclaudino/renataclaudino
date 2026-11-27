@@ -2,8 +2,7 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=FF9900&center=true&vCenter=true&width=650&lines=Oi,+eu+sou+a+Renata+%E2%98%81%EF%B8%8F;Perdidamente+apaixonada+por+nuvem+e+por+gatos+%F0%9F%90%B1;Python+%7C+Java+%7C+AWS;Seguran%C3%A7a+da+informa%C3%A7%C3%A3o+%F0%9F%94%90)
 
-<img src="https://media1.tenor.com/m/CZ9AzgDjAd8AAAAd/aa-aaa.gif" width="220" alt="Gatinho"/>
-
+<img src="https://raw.githubusercontent.com/renataclaudino/renataclaudino/main/gato.gif" width="220" alt="Gatinho"/>
 <br>
 
 ![Estudante](https://img.shields.io/badge/Fatec_Franca-An%C3%A1lise_e_Desenvolvimento_de_Sistemas-1F2A44?style=for-the-badge)
